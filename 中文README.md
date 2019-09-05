@@ -34,6 +34,13 @@
 
 为考虑隐私问题，所有数据仅在本地保存和处理。你可以在设置中导出或删除所有数据
 
+# 看板
+
+番茄日志集成了[看板(Kanban Board)](https://en.wikipedia.org/wiki/Kanban_board)来协助你进行项目时间管理。
+
+看板中可以添加多个列表，主要可分为待办(Todo)，正在处理(In Progress)，和完成(Done)三种。你也可以自定义你的看板。在每一列中可以添加待办卡片，你可以在其中设置预计时间花费。番茄日志将协助你进行对应的时间花费记录，当你设置专注于一个看板时，它将自动将你的番茄时间与该看板中的正在处理(In Progress)的待办卡片关联起来。从而你可以更精准地掌握你的项目时间花费，并更好地进行项目时间规划。
+
+
 # 下载链接
 
 该应用目前仅支持Windows和macOS
@@ -57,15 +64,23 @@ yarn build
 # 截图
 
 
-<p align="center">
-  <img src="https://i.postimg.cc/J4dZyJNL/image.png" width="360"/>
-</p>
-<p align="center">
-  <img src="https://i.postimg.cc/L8cPDpQQ/image.png" width="360"/>
-</p>
-<p align="center">
-  <img src="https://i.postimg.cc/05S76rtM/image.png" width="360"/>
-</p>
+| **番茄日志** |**在托盘中显示倒计时**|
+|:-|:-|
+| <img src="https://i.postimg.cc/Fs87Gx0w/choose-Focuse.gif" width="256"/>|<img src="https://i.postimg.cc/LsMhF6CT/tray.png" width="256"/>|
+|**工作时段结束**|**切换工作休息模式**|
+|<img src="https://i.postimg.cc/fT9wWQ0g/session-Finished.gif" height="256"/>|<img src="https://i.postimg.cc/DZp202gR/switch-Mode.gif" height="256"/>|
+
+| **看板**| **可拖动的列表和卡片** |
+|:-| :- |
+| <img src="https://i.postimg.cc/rs136CfV/Kanban-Board.png" height="256"/>|  <img src="https://i.postimg.cc/7Zrqft3P/moving-Around.gif" height="256"/>|
+| **评估你的时间花费**| **搜索卡片**|
+| <img src="https://i.postimg.cc/HxRzScHp/todo.png" height="256"/>|  <img src="https://i.postimg.cc/CLBKZf97/search-Card.gif" height="256"/>|
+
+| **可视化**|
+|:-|
+| <img src="https://i.postimg.cc/CKH5hT9V/vis.png" width="512"/>|
+| <img src="https://i.postimg.cc/d150CRqH/vis1.png" width="512"/>|
+  
 
 
 
